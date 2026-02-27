@@ -28,6 +28,7 @@ body {
   place-items: center;
   min-width: 320px;
   min-height: 100vh;
+  /* background is controlled in app.css so pages can define their own themes */
 }
 
 h1 {

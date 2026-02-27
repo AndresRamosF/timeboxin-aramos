@@ -23,6 +23,18 @@
 
 ## Description
 
+Este backend es una API mínima de ejemplo para la aplicación TimeBoxin.
+Se ha añadido un endpoint `POST /auth/login` con un único usuario fijo que permite
+probar la funcionalidad de inicio de sesión desde el front-end.
+
+```
+correo: user@example.com
+contraseña: secret
+```
+
+Puedes cambiar las credenciales o implementar una lógica más completa editando
+`src/app.controller.ts`.
+
 [Nest](https://github.com/nestjs/nest) framework TypeScript starter repository.
 
 ## Project setup
